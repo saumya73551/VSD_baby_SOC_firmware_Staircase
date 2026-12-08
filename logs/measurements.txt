@@ -1,0 +1,29 @@
+T_clk (median) = 35.416 ns  (28.24 MHz)
+
+first 20 changes of RV_TO_DAC:
+      162.5 ns  code=  17  V=0.017
+      387.5 ns  code=   0  V=0.000  dt=225.0 ns = 6.4 clk
+     3256.2 ns  code=  64  V=0.063  dt=2868.7 ns = 81.0 clk
+     6266.6 ns  code= 128  V=0.125  dt=3010.4 ns = 85.0 clk
+     9276.9 ns  code= 192  V=0.188  dt=3010.4 ns = 85.0 clk
+    12287.3 ns  code= 256  V=0.250  dt=3010.4 ns = 85.0 clk
+    15297.6 ns  code= 320  V=0.313  dt=3010.4 ns = 85.0 clk
+    18308.0 ns  code= 384  V=0.375  dt=3010.4 ns = 85.0 clk
+    21318.4 ns  code= 448  V=0.438  dt=3010.4 ns = 85.0 clk
+    24328.7 ns  code= 512  V=0.500  dt=3010.4 ns = 85.0 clk
+    27339.1 ns  code= 576  V=0.563  dt=3010.4 ns = 85.0 clk
+    30349.4 ns  code= 640  V=0.626  dt=3010.4 ns = 85.0 clk
+    33359.8 ns  code= 704  V=0.688  dt=3010.4 ns = 85.0 clk
+    36370.2 ns  code= 768  V=0.751  dt=3010.4 ns = 85.0 clk
+    39380.5 ns  code= 832  V=0.813  dt=3010.4 ns = 85.0 clk
+    42390.9 ns  code= 896  V=0.876  dt=3010.4 ns = 85.0 clk
+    45401.2 ns  code= 960  V=0.938  dt=3010.4 ns = 85.0 clk
+    48517.8 ns  code=   0  V=0.000  dt=3116.6 ns = 88.0 clk
+    51528.2 ns  code=  64  V=0.063  dt=3010.4 ns = 85.0 clk
+    54538.6 ns  code= 128  V=0.125  dt=3010.4 ns = 85.0 clk
+
+levels seen: [0, 17, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960]
+hold per step: min 2868.7  median 3010.4  max 3010.4 ns = 85.0 clk (median)
+hold at top level 960: ['3116.6', '3116.6', '3116.6'] ns
+restarts found: 9
+period: median 48272.0 ns = 48.3 us = 1363 clk
